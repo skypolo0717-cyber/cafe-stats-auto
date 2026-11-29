@@ -517,6 +517,13 @@
       "memberCount": 145185,
       "visitorCount": 21207918,
       "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:27.864Z",
+      "memberCount": 145186,
+      "visitorCount": 21208734,
+      "citationCount": null
     }
   ],
   "10110775": [
@@ -1037,6 +1044,13 @@
       "memberCount": 2381816,
       "visitorCount": 918426969,
       "citationCount": 55790000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:18.350Z",
+      "memberCount": 2382263,
+      "visitorCount": 918685166,
+      "citationCount": 55820000
     }
   ],
   "10209062": [
@@ -1556,6 +1570,13 @@
       "checkedAt": "2026-11-28T22:17:50.472Z",
       "memberCount": 2458464,
       "visitorCount": 476139668,
+      "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:23.591Z",
+      "memberCount": 2458598,
+      "visitorCount": 476159266,
       "citationCount": null
     }
   ],
@@ -2077,6 +2098,13 @@
       "memberCount": 2326774,
       "visitorCount": 532160638,
       "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:21.539Z",
+      "memberCount": 2326767,
+      "visitorCount": 532166135,
+      "citationCount": null
     }
   ],
   "10368680": [
@@ -2596,6 +2624,13 @@
       "checkedAt": "2026-11-28T22:17:57.014Z",
       "memberCount": 164934,
       "visitorCount": 17050872,
+      "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:29.946Z",
+      "memberCount": 164950,
+      "visitorCount": 17052439,
       "citationCount": null
     }
   ],
@@ -3117,6 +3152,13 @@
       "memberCount": 415298,
       "visitorCount": 64433533,
       "citationCount": 1430000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:33.133Z",
+      "memberCount": 415299,
+      "visitorCount": 64436127,
+      "citationCount": 1430000
     }
   ],
   "11211755": [
@@ -3636,6 +3678,13 @@
       "checkedAt": "2026-11-28T22:17:51.567Z",
       "memberCount": 124308,
       "visitorCount": 21286891,
+      "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:24.651Z",
+      "memberCount": 124306,
+      "visitorCount": 21287503,
       "citationCount": null
     }
   ],
@@ -4157,6 +4206,13 @@
       "memberCount": 524183,
       "visitorCount": 118174151,
       "citationCount": 8410000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:20.493Z",
+      "memberCount": 524216,
+      "visitorCount": 118189079,
+      "citationCount": 8440000
     }
   ],
   "14552561": [
@@ -4676,6 +4732,13 @@
       "checkedAt": "2026-11-28T22:17:55.959Z",
       "memberCount": 119961,
       "visitorCount": 6873209,
+      "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:28.918Z",
+      "memberCount": 119962,
+      "visitorCount": 6873420,
       "citationCount": null
     }
   ],
@@ -5197,6 +5260,13 @@
       "memberCount": 67072,
       "visitorCount": 7261982,
       "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:26.762Z",
+      "memberCount": 67082,
+      "visitorCount": 7262748,
+      "citationCount": null
     }
   ],
   "20421433": [
@@ -5717,6 +5787,13 @@
       "memberCount": 804518,
       "visitorCount": 143991271,
       "citationCount": 23420000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:19.391Z",
+      "memberCount": 804769,
+      "visitorCount": 144046603,
+      "citationCount": 23450000
     }
   ],
   "20508270": [
@@ -6237,6 +6314,13 @@
       "memberCount": 609609,
       "visitorCount": 86487456,
       "citationCount": 16620000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:17.319Z",
+      "memberCount": 609862,
+      "visitorCount": 86557657,
+      "citationCount": 16720000
     }
   ],
   "25158488": [
@@ -6757,6 +6841,13 @@
       "memberCount": 860703,
       "visitorCount": 241588739,
       "citationCount": 2000000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:31.072Z",
+      "memberCount": 860726,
+      "visitorCount": 241596744,
+      "citationCount": 2010000
     }
   ],
   "25312684": [
@@ -7277,6 +7368,13 @@
       "memberCount": 746165,
       "visitorCount": 120928599,
       "citationCount": 23290000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:22.566Z",
+      "memberCount": 746335,
+      "visitorCount": 120978124,
+      "citationCount": 23320000
     }
   ],
   "28022184": [
@@ -7797,6 +7895,13 @@
       "memberCount": 302380,
       "visitorCount": 39247785,
       "citationCount": 4360000
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:32.084Z",
+      "memberCount": 302472,
+      "visitorCount": 39255239,
+      "citationCount": 4360000
     }
   ],
   "28335242": [
@@ -8316,6 +8421,13 @@
       "checkedAt": "2026-11-28T22:17:52.658Z",
       "memberCount": 171299,
       "visitorCount": 18215005,
+      "citationCount": null
+    },
+    {
+      "date": "2026-11-30",
+      "checkedAt": "2026-11-29T22:21:25.707Z",
+      "memberCount": 171306,
+      "visitorCount": 18216202,
       "citationCount": null
     }
   ]
